@@ -23,16 +23,17 @@ Todas las Historias de Usuario se registrarán en forma de issue, lo más detall
 <p>26 de abril: Compartimos errores de compilación y dudas en ejercicios para resolverlos en equipo.</p>
 <p>27 de abril: Registramos la entrega del Sprint 0 en la plataforma. Envío archivo al grupo. Creación y suscripción al foro de equipos para resolución de problemas y devolución de entregas.</p>
 <p>29 de abril: Coordinamos reunión fuera del programa, para realizar en equipo la inicialización del proyecto con las nuevas herramientas/programas.</p>
+
 ### _Sprint 0 Retrospective_
-* Logra conectarse al repositorio GitHub (colaboradores). **LOGRADO**
-* Logra agregar Issues como Historia de Usuarios. **EN PROCESO**. _Cada funcionalidad, como la especifican son tareas y están asociadas a una historia de usuario. Se sugiere además, agregar los criterios de aceptación. Relacionar con la historia de usuario. Se puede utilizar la anotación #TK01, #TK02 y en la #US asociarla. _
-* Respeta Nomenclatura de las issues sugeridas. **EN PROCESO.**
-* Logra agregar Milestone por Sprints: Se debe agregar un hito o milestone, que engloba al sprint con fechas de inicio y final. **LOGRADO**.
-* Logra evidenciar trabajo individual: queda registro de participación de todos los miembros del grupo. Ej. en las ceremonias, escritura de documentos IEEE830, etc..
-* Logra crear Wiki con registro de ceremonias por SPRINT (daily, review, retrospective) y novedades del equipo. **EN PROCESO**. _Revisar concepto de cada ceremonia. La Planning define las historias de usuario a completar en el sprint, las daily son reuniones cortas dónde cada quién responde tres preguntas.. la descripción de las ceremonias describe trabajo de equipo. _
-* Asigna y distribuye issues a cada miembro del equipo:.
-* Logra documentar el proyecto mediante en IEEE 830 para el cliente:  más requerimientos.  **EN PROCESO**. _Se sugiere: Agregar requerimientos funcionales. Agregar la verificación de calidad. Debe quedar claro qué sprints corresponden a este año. Revisar. _
-* Utiliza kanban (Product Backlog, ToDo, In process, Finished). **NO EVIDENCIA** (Error de privacidad comunicado).
+<p> 1.Logra conectarse al repositorio GitHub (colaboradores). **LOGRADO**</p>
+<p> 2.Logra agregar Issues como Historia de Usuarios. **EN PROCESO**. _Cada funcionalidad, como la especifican son tareas y están asociadas a una historia de usuario. Se sugiere además, agregar los criterios de aceptación. Relacionar con la historia de usuario. Se puede utilizar la anotación #TK01, #TK02 y en la #US asociarla._ </p>
+<p> 3.Respeta Nomenclatura de las issues sugeridas. **EN PROCESO.**</p>
+<p> 4.Logra agregar Milestone por Sprints: Se debe agregar un hito o milestone, que engloba al sprint con fechas de inicio y final. **LOGRADO**.</p>
+<p> 5.Logra evidenciar trabajo individual: queda registro de participación de todos los miembros del grupo. Ej. en las ceremonias, escritura de documentos IEEE830, etc..</p>
+<p> 6.Logra crear Wiki con registro de ceremonias por SPRINT (daily, review, retrospective) y novedades del equipo. **EN PROCESO**. _Revisar concepto de cada ceremonia. La Planning define las historias de usuario a completar en el sprint, las daily son reuniones cortas dónde cada quién responde tres preguntas.. la descripción de las ceremonias describe trabajo de equipo. _</p>
+<p> 7.Asigna y distribuye issues a cada miembro del equipo:.</p>
+<p> 8.Logra documentar el proyecto mediante en IEEE 830 para el cliente:  más requerimientos.  **EN PROCESO**. _Se sugiere: Agregar requerimientos funcionales. Agregar la verificación de calidad. Debe quedar claro qué sprints corresponden a este año. Revisar. _</p>
+<p> 9.Utiliza kanban (Product Backlog, ToDo, In process, Finished). **NO EVIDENCIA** (Error de privacidad comunicado).</p>
 
 ### _Sprint 1 Planning_
 <p>30 de abril: Se comparte un archivo con los programas con sus versiones, links de descarga, comandos de vsc, etc: https://docs.google.com/document/d/1JyKwTGYZXVXahGYkVNOfmIt1MsH_ZOhsCcEnRwg_MpA/edit?usp=sharing . Probamos "en vivo" los comandos con un proyecto de prueba y el compañero Marcelo nos mostró cómo quedó el proyecto ya inicializado con Angular, repasamos funcionamiento, ayudamos al compañero Leonardo con un detalle de código para mostrar las imágenes en el componente "landing" autoasignado. Repasamos los issues abiertos y su distribución para completar la migración a angular.
