@@ -40,7 +40,7 @@ Todas las Historias de Usuario se registrarán en forma de issue, lo más detall
 Con respecto a la división de repositorios front/back, el repo de front será renombrado luego de la devolución de la primera entrega (en la medida de lo posible), informando al equipo de profesores el cambio. El repo de backend, por el momento sólo tiene la carpeta de backend desarrollada en 2023, cuando estén las directivas sobre el tratamiento del mismo, los issues abiertos sobre el backend, serán migrados al otro repositorio. La apertura de nuevos issues e historias de usuario, está completamente abierta, el desarrollo de los mismos dependerá de los requerimientos y el tiempo que nos lleve lograr primero los que se refieran a requerimientos calificados por el instituto.</p>
 <img src="https://github.com/CodeSquadISPC/CodeSquadRepo/assets/100625720/e8adfe4d-a521-4fa3-9484-0556092a07b6" width="650"/>
 
-### _Daily_ 
+### _Daily Sprint 1_ 
 2 de mayo: asignación de issues a los miembros que faltaban. Comenzaremos con el desarrollo de una funcionalidad cada uno. Una vez terminadas esas, se reasignarán tareas para continuar, de manera que todos tengamos el mismo nivel de responsabilidad/desarrollo. Los que terminan primero serán asignados como ayudantes a los que tiene dificultades. Se recomienda cerrar los issues con comentarios sobre lo realizado. Una vez el código desarrollado en la rama personal esté finalizado, realizar merge a la develop para pulir la congruencia de lo realizado individualmente.
 3 de mayo: Recibimos las directivas para el Sprint 1. Se edita el documento IEEE830 con las novedades, issues, historias de usuario, etc. Se editan los issues con más información a partir de las indicaciones, los que pertenecen al frontend se ligaron al Sprint 1 y al Sprint 2, editando el milestone y el kanban. Los issues correspondientes al backend se migraron al otro repositorio, con su respectivo proyecto/kanban/milestone. Queda pendiente la modificación del nombre del repo de frontend previo a la fecha de entrega y con su correspondiente notificación al equipo calificador.
 4 de mayo: resolución de dudas de organización de carpetas en el proyecto. Se propone el miércoles 8 de mayo como primera entrega de desarrollos.
@@ -49,12 +49,48 @@ Con respecto a la división de repositorios front/back, el repo de front será r
 
 **A partir de hoy, 8 de mayo, se registrarán las ceremonias según correcciones del Sprint 0**
 
-[Registro de Daily Sprint 1:](https://docs.google.com/spreadsheets/d/1BY2Uc1kK2t4brHWawVjYXl_RDeae-bLW4ATXnTTQ1s4/edit#gid=0)
+[Registro de Daily Sprint 1:](https://docs.google.com/spreadsheets/d/1BY2Uc1kK2t4brHWawVjYXl_RDeae-bLW4ATXnTTQ1s4/edit?usp=sharing)
 
+### _Sprint 1 Review_
+<p>Se presentó un video de lo logrado hasta el momento como equipo. A partir de ello, se analizó lo siguiente: </p>
+<p>Calificación general del sprint 1: </p>
+<p>* Excelente: 71.4%</p>
+<p>* Bueno: 28.6%</p>
+<p>Calidad de trabajo:</p>
+<p>* Muy alta: 14.3%</p>
+<p>* Alta: 71.4%</p>
+<p>* Media: 14.3%</p>
+<p>Se cumplió con las expectativas del cliente?:</p>
+<p>* Si, totalmente: 14.3%</p>
+<p>* Si, en su mayoría: 85.7%</p>
+<p>Aspectos del sprint 1 más exitosos:</p>
+<p>* Cumplimiento de objetivos, Calidad del trabajo, Colaboración y comunicación, Resolución de problemas, Apoyo mutuo, Empatía, Objetivos Claros, Compromiso</p>
+<p>Aspectos mejorables a partir del sprint 1:</p>
+<p>* Compromiso individual, Velocidad de entrega.</p>
+<p>Impedimentos:</p>
+<p>* Falta de conocimientos y tiempos personales.</p>
+<p>Califica la comunicación y colaboración del equipo (del 1 -mala- al 5 -Excelente-):</p>
+<p>* 4: 85.7%</p>
+<p>* 5: 14.3%</p>
+<p>Sugerencias: </p>
+<p>* Mejor distribución de los tiempos personales para llegar más tranquilos a las entregas, Aprender más sobre los nuevos frameworks, Mejorar la comunicación y tiempos de entrega.</p>
+ 
 ### _Sprint 1 Retrospective_
+</p>Al acordar entre todos que algo que se puede mejorar es el tiempo de entrega, vamos a poner de los aspectos positivos en este punto, para así fortalecer el trabajo en equipo y tener un desarrollo más logrado.</p>
 
-### _Sprint Planning_
+### _Sprint 2 Planning_
+<p> 15 de mayo </p>
+<p> Presentes: Analia Pellicer, Franco Orellana, Ivette Nobiltá, Leonardo Plaza, Marcelo Luna, Nahir Ñañez, Virginia Falconi. </p>
+<p> Se actualiza el backlog para empezar a trabajar en los nuevos requerimientos hasta que se nos envíen las directivas desde el Instituto. 
+* En relación al frontend:  los issues de frontend tienen que ser entregados a más tardar el 24 de mayo. Así podemos corroborar que todo funciona antes de conectarlo al back y a la bbdd. meet 16 de mayo: se tratará la herencia de componentes para trabajar en los nuevos issues.
+* En relación al backend: meet 16 de mayo a las 16hs: se tratarán los conceptos de backend, los comandos para realizar el proyecto, cómo trabajar con el proyecto, cómo conistruir la base de datos, etc. Se grabará la sesión para compartirlo con quien no pueda conectarse. 
+* En relación a la gestión de proyectos: La daily serán 3 preguntas individuales, si no hay respuesta, se registrará como "ausente". Si no comunican inconvenientes se supondrá que van bien y no necesitan ayuda.</p>
 
-### _Daily_
+<img src="https://github.com/CodeSquadISPC/CodeSquadRepoFrontend/assets/100625720/3c823a25-7e7c-4e58-bddc-aac5e3379925" width="650"/>
+<img src="https://github.com/CodeSquadISPC/CodeSquadRepoFrontend/assets/100625720/29bb4c6c-6b99-4123-9196-85a44478525a" width="650"/>
+
+### _Daily Sprint 2_
+Registro de Daily Sprint 2: 
+https://docs.google.com/spreadsheets/d/1mtyPvPUOzSbYn6oFnh7dzXxe-KuQznhFFF-fkiiGZl0/edit?usp=drive_link
 
 ### _Sprint 2 Retrospective_
